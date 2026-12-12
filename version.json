@@ -1,7 +1,7 @@
 {
-  "version": "0.9.1",
-  "notes": "What's new in 0.9.1 (beta):\n- Fixed Finn's voice: removed the red \"Unknown control: Audio\" box covering the screen (audio service registered correctly).\n- Egypt and Brazil packs playable, Finn animated and speaking, navigation buttons under the score card.\n- Automatic in-app updates.",
-  "download_url": "https://github.com/ahmed2252003/finn-spot-the-lie-releases/releases/download/v0.9.1/FinnSpotTheLie.apk",
-  "size_bytes": 54722652,
-  "sha256": "7645313e37f5a0af6d41da647db49f2f82935b343de133c2ff01697863e7c7c1"
+  "version": "0.9.2",
+  "notes": "What's new in 0.9.2 (beta):\n- Finn's voice actually plays now (playback was never started).\n- Smooth animation and no more screen flicker: Finn glides, bounces and celebrates without blank frames.\n- Egypt and Brazil packs playable; automatic in-app updates.",
+  "download_url": "https://github.com/ahmed2252003/finn-spot-the-lie-releases/releases/download/v0.9.2/FinnSpotTheLie.apk",
+  "size_bytes": 54721512,
+  "sha256": "9faa82bc5daa23bf4f8eda628142cf074424c1b601504a725a3428bbb65cb286"
 }
