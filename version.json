@@ -1,7 +1,7 @@
 {
-  "version": "0.9.2",
-  "notes": "What's new in 0.9.2 (beta):\n- Finn's voice actually plays now (playback was never started).\n- Smooth animation and no more screen flicker: Finn glides, bounces and celebrates without blank frames.\n- Egypt and Brazil packs playable; automatic in-app updates.",
-  "download_url": "https://github.com/ahmed2252003/finn-spot-the-lie-releases/releases/download/v0.9.2/FinnSpotTheLie.apk",
-  "size_bytes": 54721512,
-  "sha256": "9faa82bc5daa23bf4f8eda628142cf074424c1b601504a725a3428bbb65cb286"
+  "version": "0.9.3",
+  "notes": "What's new in 0.9.3 (beta):\n- Full-screen Finn: the phone status and navigation bars hide while you play (swipe from the edge to peek).\n- Android Back button now goes back a screen instead of leaving the game.\n- Smooth scrolling, and the app keeps clear of the phone bars.\n- New Statistics screen: stars, accuracy, lies caught, streaks and pack-by-pack bests.\n- New About Finn screen: who Finn is, how to play, free vs PRO packs.\n- Finn's own launcher icon, and Follow Finn links on Home and Pack Complete.\n- December magic: Santa Finn, falling snow and a Christmas countdown banner on Home.\n- Packs finished below ★★★ now invite a replay for the third star.",
+  "download_url": "https://github.com/ahmed2252003/finn-spot-the-lie-releases/releases/download/v0.9.3/FinnSpotTheLie.apk",
+  "size_bytes": 55297716,
+  "sha256": "491495a56a7261b4ba597df83c54fbdee3da77cf25ed41af5b710971d2bca019"
 }
